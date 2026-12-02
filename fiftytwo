@@ -1,0 +1,41 @@
+[
+{
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/AlfBank.png",
+    "name": "Деньги без процентов",
+    "rating": 5,
+    "age": "от 18 лет",
+    "sum_one": "от 1 000 до 5 000 000 руб",
+    "odobrenie": "Высокое",
+    "url": "https://alfabank.ru/get-money/credit/credit-cash/short/#form"
+  },
+  {
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/tbank.png",
+    "name": "Хорошие условия",
+    "rating": 5,
+    "age": "от 18 лет",
+    "sum_one": "от 1 000 до 7 000 000 руб",
+    "odobrenie": "Высокое",
+    "url": "https://www.tbank.ru/loans/cash-loan/"
+  },
+  {
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/sovkobank.png",
+    "name": "25 дней без процентов",
+    "rating": 5,
+    "age": "от 18 лет",
+    "sum_one": "от 1 000 до 30 000 руб",
+    "odobrenie": "Высокое",
+    "url": "https://sovcombank.ru/credits/cash?utm_referrer=https%3A%2F%2Fsovcombank.ru%2Fcredits%2Fcash%3Fysclid%3Dmhub0jdtno262048809"
+  },
+   {
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/genbankruu.png",
+    "name": "Первый месяц без процентов",
+    "rating": 5,
+    "age": "от 18 лет",
+    "sum_one": "от 1 000 до 4 000 000 руб",
+    "odobrenie": "Высокое",
+    "url": "https://raw.githubusercontent.com/vrsstudio/img/main/genbankruu.png"
+  }
+
+
+  
+]
