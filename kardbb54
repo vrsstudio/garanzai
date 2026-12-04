@@ -1,0 +1,18 @@
+[
+
+{
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/gold_card_transparent.png",
+    "company_name": "Кредит до 6 000 000 ",
+    "loan_amount":"от 1 000 до 70 000 ₽",
+   "url": "https://www.vtb.ru/personal/karty/kreditnye/vozmozhnosti/"
+  }
+,
+
+{
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/karta_worldpl.png",
+    "company_name": "Кредит на любые нужды",
+    "loan_amount":"от 1 500 до 4 000 000 ₽",
+   "url": "https://www.tbank.ru/cards/credit-cards/tinkoff-platinum/?internal_source=filter_main"
+  }
+  
+]
