@@ -1,0 +1,20 @@
+[
+{
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/genbankruu.png",
+    "company_name": "Хорошие условия",
+    "loan_amount":"от 500 до 2 000 000 ₽",
+   "url": "https://www.genbank.ru/chastnym-litsam/credit_for_clients/kredity-dlya-chastnykh-lits-/dostupnyy/#product-opening"
+  },
+{
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/tbank.png",
+    "company_name": "Кредит до 5 000 000 ",
+    "loan_amount":"от 2000 до 4 000 000 ₽",
+   "url": "https://www.tbank.ru/loans/cash-loan/"
+  },
+{
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/AlfBank.png",
+    "company_name": "Кредит на любые нужды",
+    "loan_amount":"от 1000 до 4 500 000 ₽",
+   "url": "https://alfabank.ru/get-money/credit/credit-cash/short/#form"
+  }
+]
