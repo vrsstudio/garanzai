@@ -1,25 +1,25 @@
 [
 {
-    "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/gold_card_transparent.png",
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/otp-bank327.png",
     "company_name": "Кредит до 6 000 000 ",
-    "loan_amount":"от 1 000 до 7 000 000 ₽",
-   "url": "https://www.mastercard.com/ua/uk/personal/find-a-card/debit-card/standard-debit-mastercard.html"
+    "loan_amount":"от 1 000 до 3 000 000 ₽",
+   "url": "https://www.otpbank.ru/retail/credits/cash/"
   }
 ,
 
 {
-    "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/gold_card_transparent.png",
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/renessans.png",
     "company_name": "Кредит до 6 000 000 ",
-    "loan_amount":"от 1 000 до 5 000 000 ₽",
-   "url": "https://www.mastercard.com/ua/uk/personal/find-a-card/digital-card.html"
+    "loan_amount":"от 1 000 до 70 000 ₽",
+   "url": "https://anketa.rencredit.ru/app/credit/site/?utm_referrer=https%3a%2f%2frencredit.ru%2f#anketa"
   }
 ,
 
 {
-    "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/karta_worldpl.png",
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/raifazen.png",
     "company_name": "Кредит на любые нужды",
     "loan_amount":"от 1 500 до 4 000 000 ₽",
-   "url": "https://www.mastercard.com/ua/uk/personal/find-a-card/credit-card/world-mastercard.html"
+   "url": "https://www.raiffeisen.ru/retail/cards/debit/mir/"
   }
   
 ]
