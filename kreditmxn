@@ -1,22 +1,28 @@
 [
 {
-    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/moneymarketmx.png",
-    "company_name": "Solicita desde tu móvil",
-    "loan_amount":"Hasta 95 000 mxn",
-   "url": "https://track-pdlp.com/h/1rab6891ae808c54a?subid=mx4"
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/amigoslonmxn.png",
+    "company_name": "Haz tu solicitud en línea ya",
+    "loan_amount":"Hasta 90 000 mxn",
+   "url": "https://track-pdlp.com/h/1qne6891ae7ca7b77?subid=mx4"
   },
 {
-    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/finmercadomx.png",
-    "company_name": "Transparente y seguro",
-    "loan_amount":"Hasta 150 000 mxn",
-   "url": "https://track-pdlp.com/h/1rc1688609e1d6839?subid=mx4"
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/loaneymx.png",
+    "company_name": "Montos flexibles desde $1,000 hasta $50,000 MXN",
+    "loan_amount":"Hasta 95 000 mxn",
+   "url": "https://track-pdlp.com/h/1rek68860968c840c?subid=mx4"
   },
 {
     "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/creditifymx.png",
     "company_name": "Sin aval ni garantías",
     "loan_amount":"Hasta 24 000 mxn",
    "url": "https://track-pdlp.com/h/1qrp68860a8932135?subid=mx4"
-  }
+  },
+{
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/creditnicemx.png",
+    "company_name": "Resuelve hoy, paga después",
+    "loan_amount":"Hasta 51 000 $",
+   "url": "https://track-pdlp.com/h/1qpt68860acb2cf74?subid=mx4"
+  },
 
 
 ]
