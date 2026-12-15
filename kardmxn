@@ -1,15 +1,16 @@
-[{
+[
+{
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/creditnicemx.png",
+    "company_name": "Resuelve hoy, paga después",
+    "loan_amount":"Hasta 51 000 $",
+   "url": "https://track-pdlp.com/h/1qpt68860acb2cf74?subid=mx4"
+  },
+{
     "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/amigoslonmxn.png",
     "company_name": "Creditilia",
     "loan_amount":"de 300 a 45 000 $",
    "url": "https://tds.pdl-profit.com/h/1qne6891ae7ca7b77"
   },
-{
-    "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/kueskimx.png",
-    "company_name": "Solinia",
-    "loan_amount":"de 3 500 a 23 000 $",
-   "url": "https://track-pdlp.com/h/1qqb68860a98229aa"
-  } ,
 {
     "logo": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/finmercadomx.png",
     "company_name": "Rápido y conveniente",
