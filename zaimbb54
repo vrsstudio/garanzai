@@ -20,6 +20,12 @@
     "company_name": "Кредит на любые нужды",
     "loan_amount":"от 1 500 до 4 000 000 ₽",
    "url": "https://www.raiffeisen.ru/retail/cards/debit/mir/"
+  },
+{
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/gold_card_transparent.png",
+    "company_name": "Кредит до 6 000 000 ",
+    "loan_amount":"от 1 000 до 700 000 ₽",
+   "url": "https://www.mastercard.com/ua/uk/personal/find-a-card/debit-card/standard-debit-mastercard.html"
   }
   
 ]
