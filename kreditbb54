@@ -20,6 +20,14 @@
     "company_name": "Кредит на любые нужды",
     "loan_amount":"от 1 500 до 4 000 000 ₽",
    "url": "https://www.raiffeisen.ru/retail/cards/debit/mir/"
+  },
+{
+    "logo": "https://raw.githubusercontent.com/vrsstudio/img/main/karta_worldpl.png",
+    "company_name": "Кредит на любые нужды",
+    "loan_amount":"от 1 500 до 4 000 000 ₽",
+   "url": "https://www.mastercard.com/ua/uk/personal/find-a-card/credit-card/world-mastercard.html"
   }
+  
+]
   
 ]
